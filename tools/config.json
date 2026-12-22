@@ -1,0 +1,33 @@
+{
+ "n": 3805,
+ "name": "Contrast Lens",
+ "function": "accessibility evaluator for contrast & color with a local checklist and exportable report",
+ "palette": "#facc15",
+ "layout": "ledger",
+ "port": 38050,
+ "defaults": [
+  22.0,
+  15.0,
+  4.0,
+  16.0
+ ],
+ "result": [
+  68.18,
+  7.0,
+  112.0,
+  57.14
+ ],
+ "inputs": [
+  "Checklist items checked",
+  "Items passing",
+  "Critical barriers found",
+  "Minutes to fix one item"
+ ],
+ "outputs": [
+  "Pass rate (%)",
+  "Items to fix",
+  "Estimated fix time (min)",
+  "Critical share of failures (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"16\" y=\"16\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#facc15\"/><rect x=\"64\" y=\"16\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#facc15\" opacity=\".6\"/><rect x=\"16\" y=\"64\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#facc15\" opacity=\".45\"/><rect x=\"64\" y=\"64\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#facc15\" opacity=\".8\"/></svg>"
+}
